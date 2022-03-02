@@ -15,6 +15,8 @@ We’d like to see this calculation used in a web application where employers in
 ***
 Considering the requirements of calculating the deductions and costs for an employee and their benefits with the given information and discounts that needs to be applied, the application need a way to enter this information. It isn't required to store this information, so the database layer as in storing and retrieving records part has not been implemented. 
 
+Given requirements are coded in as constants. Other important aspect to notice is that costs and number of paychecks will lead to never ending decimals in the calculations but in the world of money and currencies we need to consider only 2 decimals, least being 1 penny. So, taking the rounding of the calculations and reevaluating the last paycheck so the total calculations will sum up to the totals perfectly with out losing any money. 
+
 
 Home Page 
 
