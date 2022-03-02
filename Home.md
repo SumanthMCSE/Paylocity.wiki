@@ -6,13 +6,28 @@ One of the critical functions that we provide for our clients is the ability to 
 
 We’d like to see this calculation used in a web application where employers input employees and their dependents, and get a preview of the costs. This is of course a contrived example. We want to know how you would implement the application structure and calculations and get a brief preview of how you work.
 ## Please implement a web application based on these assumptions:
-*All employees are paid $2000 per paycheck before deductions
+* All employees are paid $2000 per paycheck before deductions
 * There are 26 paychecks in a year
 
 
 ***
 ### **SOLUTION**
 ***
+Home Page 
+
+![HomePage](https://user-images.githubusercontent.com/100801082/156457992-ce818178-4ef1-46cd-8606-e48dc8c3cefc.png)
+
+Employee Information Entry Page
+
+![EmployeeEntryPage](https://user-images.githubusercontent.com/100801082/156457561-3ac27d00-b69b-416c-8072-6fae3ee4c093.png)
+
+Employee Information With Dependents Entry Page
+  
+![EmployeeEntryWithDependentPage](https://user-images.githubusercontent.com/100801082/156457681-535e417b-0ef6-4050-9673-88d383c2b4a1.png)
+
+Result Page 
+
+![ResultsPage](https://user-images.githubusercontent.com/100801082/156458040-f11a065a-078a-47d9-a27a-3776e95f6f67.png)
 
 ### Technologies Used In This Project 
 * Visual Studio Professional 2017 
