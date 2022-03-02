@@ -42,4 +42,5 @@ Result Page
 * jQuery 3.3.1
 * Unity.MVC 5.11.1 
 
+To run the project, please install the above mentioned packages and references respectively as required. 
 
