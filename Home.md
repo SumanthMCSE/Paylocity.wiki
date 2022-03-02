@@ -11,8 +11,15 @@ We’d like to see this calculation used in a web application where employers in
 
 
 ***
-### SOLUTION
+### **SOLUTION**
 ***
 
+### Technologies Used In This Project 
+* Visual Studio Professional 2017 
+* AutoMapper 9.0.0
+* BeginCollectionItem 1.2.1
+* Bootstrap 3.3.7
+* jQuery 3.3.1
+* Unity.MVC 5.11.1 
 
 
