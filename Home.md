@@ -13,6 +13,9 @@ We’d like to see this calculation used in a web application where employers in
 ***
 ### **SOLUTION**
 ***
+Considering the requirements of calculating the deductions and costs for an employee and their benefits with the given information and discounts that needs to be applied, the application need a way to enter this information. It isn't required to store this information, so the database layer as in storing and retrieving records part has not been implemented. 
+
+
 Home Page 
 
 ![HomePage](https://user-images.githubusercontent.com/100801082/156457992-ce818178-4ef1-46cd-8606-e48dc8c3cefc.png)
